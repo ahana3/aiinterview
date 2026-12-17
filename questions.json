@@ -1,0 +1,23 @@
+[
+    {
+        "question": "What is a for loop?",
+        "expected_answers": [
+            "A for loop is a control flow statement that iterates over a sequence of elements, executing a block of code for each element.",
+            "A programming construct that repeats a block of code for a specific number of times, typically over an iterable like a list or array."
+        ]
+    },
+    {
+        "question": "Explain the difference between a list and a tuple in Python.",
+        "expected_answers": [
+            "Lists are mutable, meaning their elements can be changed, while tuples are immutable, and their elements cannot be changed after creation.",
+            "The key difference is mutability. Lists are enclosed in square brackets and can be modified, whereas tuples are enclosed in parentheses and are static."
+        ]
+    },
+    {
+        "question": "What is a class in object-oriented programming?",
+        "expected_answers": [
+            "A class is a blueprint or a template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods).",
+            "In OOP, a class defines a data structure and the methods that operate on that data. It's a template for objects."
+        ]
+    }
+]
